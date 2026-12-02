@@ -1,0 +1,150 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #172554, #2563a5, #38bdf8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+    color: #1e293b;
+}
+
+.converter-container {
+    width: 100%;
+    max-width: 500px;
+    text-align: center;
+}
+
+.heading {
+    color: white;
+    margin-bottom: 30px;
+}
+
+.tagline {
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: 700;
+    margin-bottom: 12px;
+    color: #bfdbfe;
+}
+
+.heading h1 {
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+.heading > p:last-child {
+    color: #e0f2fe;
+    font-size: 15px;
+}
+
+.converter-card {
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 18px;
+    text-align: left;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2);
+}
+
+.converter-card label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 18px 0 8px;
+    color: #334155;
+}
+
+.converter-card input,
+.converter-card select {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 15px;
+    background: #f8fafc;
+    outline: none;
+}
+
+.converter-card input:focus,
+.converter-card select:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+#convertBtn {
+    width: 100%;
+    padding: 15px;
+    margin-top: 25px;
+    border: none;
+    border-radius: 8px;
+    background: #2563eb;
+    color: white;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#convertBtn:hover {
+    background: #1d4ed8;
+    transform: translateY(-2px);
+}
+
+.result {
+    margin-top: 22px;
+    padding: 20px;
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    border-radius: 10px;
+    color: #1e40af;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+.reset-btn {
+    width: 100%;
+    padding: 12px;
+    margin-top: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background: white;
+    color: #475569;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.reset-btn:hover {
+    background: #f1f5f9;
+}
+
+footer {
+    margin-top: 25px;
+    color: #e0f2fe;
+    font-size: 12px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+    .heading h1 {
+        font-size: 27px;
+    }
+
+    .converter-card {
+        padding: 24px 20px;
+    }
+
+    .heading > p:last-child {
+        font-size: 13px;
+    }
+}
