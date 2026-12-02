@@ -1,41 +1,77 @@
 
-# THREAD & CO. – Premium Menswear Landing Page
+# Oasis Infobyte SIP – Web Development and Designing Internship
 
-## Project Overview
-THREAD & CO. is a responsive menswear brand landing page developed using HTML5 and CSS3. It showcases a modern clothing collection with a clean and elegant design.
+## Internship Overview
+This repository contains the projects completed as part of the Oasis Infobyte Summer Internship Program (SIP) – Web Development and Designing Track, Level 1.
+
+## Projects Completed
+
+### Task 1 – Landing Page
+**Project:** THREAD & CO. – Premium Menswear Landing Page
+
+A modern and responsive menswear brand landing page featuring a navigation bar, hero section, clothing collection, about section and contact section.
+
+**Technologies:** HTML5, CSS3
+
+**Folder:** `WebDev-L1-LandingPage/`
+
+### Task 2 – Personal Portfolio
+**Project:** Sabirabanu A – Personal Portfolio Website
+
+A professional and responsive portfolio showcasing personal profile, education, technical skills, internship experience, projects, achievements and certifications.
+
+**Technologies:** HTML5, CSS3
+
+**Folder:** `WebDev-L1-PersonalPortfolio/`
+
+### Task 3 – Temperature Converter
+**Project:** Temperature Converter
+
+A responsive web application that converts temperatures between Celsius, Fahrenheit and Kelvin with input validation and absolute zero validation.
+
+**Technologies:** HTML5, CSS3, JavaScript
+
+**Folder:** `WebDev-L1-TemperatureConverter/`
+
+## Repository Structure
+
+```text
+OIBSIP/
+│
+├── WebDev-L1-LandingPage/
+│   ├── index.html
+│   ├── style.css
+│   └── README.md
+│
+├── WebDev-L1-PersonalPortfolio/
+│   ├── images/
+│   ├── index.html
+│   ├── style.css
+│   └── README.md
+│
+├── WebDev-L1-TemperatureConverter/
+│   ├── index.html
+│   ├── style.css
+│   ├── script.js
+│   └── README.md
+│
+└── README.md
+```
 
 ## Technologies Used
 - HTML5
 - CSS3
-- Google Fonts
-- Unsplash Images
+- JavaScript
+- Git and GitHub
+- Visual Studio Code
 
-## Features
-- Sticky navigation bar
-- Hero section with call-to-action button
-- Men's clothing collection
-- About section
-- Contact section
-- Social media links
-- Responsive layout for mobile devices
-- Smooth scrolling
-- CSS Grid and Flexbox
+## Internship Details
+**Organization:** Oasis Infobyte  
+**Program:** Summer Internship Program (SIP)  
+**Track:** Web Development and Designing  
+**Level:** Level 1
 
-## Project Structure
-WebDev-L1-LandingPage/
-- index.html
-- style.css
-- README.md
-- images/
+## Author
+**Sabirabanu A**
 
-## How to Run
-1. Download or clone the repository.
-2. Open the project folder in Visual Studio Code.
-3. Open index.html using Live Server.
-4. View the website in your browser.
-
-## Project Purpose
-Created as part of the Oasis Infobyte Web Development and Designing Internship – Level 1 Task 1.
-
-# OIBSIP
-Oasis Infobyte SIP – Web Development and Designing Internship Projects
+GitHub: https://github.com/Sabira-2004
